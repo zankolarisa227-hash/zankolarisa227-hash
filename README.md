@@ -1,5 +1,5 @@
 
-### Junior Data Scientist / System Analyst
+### Junior Data Scientist
 
 📍 Минск · Готова к удалённой работе  
 📫 [Email](mailto:zankolarisa227@gmail.com) · [Telegram](https://t.me/larisazanko) · [GitHub](https://github.com/zankolarisa227-hash)
