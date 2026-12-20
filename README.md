@@ -77,7 +77,7 @@ Junior Data Scientist с **более чем 1 годом практическо
 
 ## Открыта к предложениям
 
-Junior Data Scientist / System Analyst  
+Junior Data Scientist 
 Удалённо или Минск · Английский: чтение технической литературы и документации
 
 
