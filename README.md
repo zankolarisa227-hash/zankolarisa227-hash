@@ -16,12 +16,10 @@ Junior Data Scientist с **более чем 1 годом практическо
 Работаю по **end-to-end подходу**: сырые данные → EDA → модель → FastAPI → Docker → CI/CD → мониторинг дрейфа → дашборд. Самостоятельна, ответственна, довожу задачи до конца и умею выстраивать приоритеты.
 <div align="center">
 
-  <img src="assets/cat-ml-ap094.gif"
+  <img src="cat-ml-ap094.gif"
        width="360"/>
 
   <br/>
-
-  <sub><b>It works! AP = 0.94. Beautiful curves. Happy cat. 🐾</b></sub>
 
 </div>
 ---
